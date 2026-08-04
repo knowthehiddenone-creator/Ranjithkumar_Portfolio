@@ -18,14 +18,7 @@ RK.skills = [
     ],
     level: 88, levelLabel: "Advanced", domain: "Engineering"
   },
-  {
-    cat: "Civil CAD & BIM",
-    skills: [
-      {n:"AutoCAD",c:"c"},{n:"Revit",c:"c"},{n:"Tekla Structures",c:"c"},
-      {n:"ArcGIS",c:"c"},{n:"MS Project",c:"c"},
-    ],
-    level: 82, levelLabel: "Proficient", domain: "Civil IT"
-  },
+  
   {
     cat: "Programming & Dev",
     skills: [
@@ -119,7 +112,7 @@ RK.projects = [
     title: "StructAI — Unified Structural Engineering Platform",
     desc: "Self-developed AI-powered structural engineering platform (ongoing). Modules: Baseplate design (IS & AISC), Isolated footing design (IS & ACI 318). Goal: reduce repetitive hand-calculation time by 70%+ through guided, code-compliant automation. Part of LTTS Plant Engineering AI Team initiative.",
     tags: ["AI","StructAI","Python","Baseplate Design","Footing Design","IS Codes","ACI","AISC","Automation"],
-    link: "#", linkText: "Ongoing — StructAI"
+    link: "https://knowthehiddenone-creator.github.io/STRUCTAI_BASEPLATE/frontend/index.html", linkText: "Ongoing — StructAI"
   },
   {
     id: "h2", cat: "hackathon",
@@ -127,7 +120,7 @@ RK.projects = [
     title: "NDT & UPT Automation Programmer & Analyser",
     desc: "Hackathon prototype (ongoing). Built an automated NDT (Non-Destructive Testing) and UPT (Ultrasonic Pulse Tomography) data programmer and analyser. Processes raw test data and delivers structured analysis results within minutes, replacing hours of manual interpretation. Built to solve a real day-to-day field challenge.",
     tags: ["NDT","UPT","Automation","Python","Data Analysis","Structural Health","Prototype"],
-    link: "#", linkText: "Ongoing — Prototype"
+    link: "https://ndt_concrete.oneapp.dev/", linkText: "Ongoing — Prototype"
   },
 
   /* ══ CIVIL — College Projects ══ */
@@ -145,7 +138,7 @@ RK.projects = [
     title: "Soil Testing — Hospital Construction, Namakkal",
     desc: "Real-world geotechnical investigation for a hospital site in Namakkal (2023). Tests included bearing capacity, moisture content, sieve analysis and settlement prediction for foundation design.",
     tags: ["Geotechnical","Field Work","Site Investigation","Soil Analysis"],
-    link: "#", linkText: "Field Project"
+    link: "https://www.linkedin.com/posts/ranjithkumar-rajendran-b62a6024b_soiltesting-construction-civilengineering-activity-7224004440884666368-BDko?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD3qFHoBIuSYbyUyaJmi52ncqqiAV4GGAOg", linkText: "Field Project"
   },
 
   /* ══ RESEARCH — Minor / Prototype / Research ══ */
@@ -155,7 +148,7 @@ RK.projects = [
     title: "Self-Healing Concrete",
     desc: "Investigated bacteria-based autonomous crack-repair mechanisms in concrete. Experimental study on compressive strength recovery and crack-width closure using Bacillus subtilis. Presented at KPR College, Coimbatore — National Level Symposium.",
     tags: ["Concrete","Materials Research","Structural","Bacteria","Published"],
-    link: "https://kprcas.ac.in", linkText: "KPR College ↗"
+
   },
   {
     id: "r2", cat: "research",
@@ -163,7 +156,7 @@ RK.projects = [
     title: "E-Waste as Partial Replacement in Concrete",
     desc: "Research on using electronic waste (PCB fragments, shredded e-waste) as partial aggregate replacement in concrete mix. Study on workability, compressive strength and sustainability metrics. Published at GMRIT AI-PITS 2024 International Conference.",
     tags: ["E-Waste","Sustainability","Concrete","Research","AI-PITS 2024"],
-    link: "https://gmrit.edu.in", linkText: "AI-PITS 2024 ↗"
+    link: "https://doi.org/10.1063/5.0279300", linkText: "AI-PITS 2024 ↗"
   },
   {
     id: "r3", cat: "research",
@@ -205,7 +198,7 @@ RK.projects = [
     title: "Futuristic Portfolio v2 (This Site)",
     desc: "This portfolio — Orbitron + Rajdhani futuristic theme, dark/light toggle, project category tabs, skills table, research section, timeline, Google Form contact, source code protection. Deployable on Vercel/Netlify.",
     tags: ["HTML","CSS","JS","Dark/Light","Animations","Source Protection"],
-    link: "#", linkText: "You Are Here"
+    link: "#", linkText: "https://ranjithkumar-portfolio.onrender.com"
   },
 
   /* ══ GENERAL — Events ══ */
@@ -266,17 +259,18 @@ RK.papers = [
     venue: "GMRIT — AI-PITS 2024 International Conference, Rajam\nAlso presented at KEC, Erode",
     badge: "AI-PITS 2024"
   },
-  {
-    type: "Paper Presented · 2023",
-    title: "Self-Healing Concrete — Bacterial Crack Repair",
-    venue: "KPR College of Engineering, Coimbatore\nNational Level Symposium",
-    badge: "KPR Symposium"
-  },
+
   {
     type: "Research Work · 2024",
     title: "Usage of Coconut Fibre in Concrete for Sustainability",
     venue: "Kongu Engineering College, Erode\nDepartment Research Work",
     badge: "KEC Research"
+  },
+    {
+    type: "Paper Presented · 2023",
+    title: "Self-Healing Concrete — Bacterial Crack Repair",
+    venue: "KPR College of Engineering, Coimbatore\nNational Level Symposium",
+    badge: "KPR Symposium"
   },
 ];
 
@@ -307,10 +301,10 @@ RK.timeline = [
 
 /* ── EDUCATION ─────────────────────────── */
 RK.edu = [
-  { yr:"Jul 2026 – Present", inst:"SRM Institute of Science and Technology — Ramapuram, Chennai", deg:"M.Tech Structural Engineering · Chennai, Tamil Nadu", score:"Pursuing", scoreUnit:"" },
-  { yr:"2021 – 2025",        inst:"Kongu Engineering College", deg:"B.E. Civil Engineering · Erode, Tamil Nadu", score:"7.59", scoreUnit:"CGPA" },
-  { yr:"2021",               inst:"SKV Matric Hr. Sec. School", deg:"HSC — Class XII · Namakkal", score:"89.18", scoreUnit:"%" },
-  { yr:"2019",               inst:"SKV Matric Hr. Sec. School", deg:"SSLC — Class X · Namakkal",  score:"86.2",  scoreUnit:"%" },
+  { yr:"Jul 2026 – Present", inst:"SRM Institute of Science and Technology — Ramapuram, Chennai", deg:"M.Tech Structural Engineering · Chennai, Tamil Nadu", score:"Pursuing" },
+  { yr:"2021 – 2025",        inst:"Kongu Engineering College", deg:"B.E. Civil Engineering · Erode, Tamil Nadu"},
+  { yr:"2021",               inst:"SKV Matric Hr. Sec. School", deg:"HSC — Class XII · Namakkal" },
+  { yr:"2019",               inst:"SKV Matric Hr. Sec. School", deg:"SSLC — Class X · Namakkal" },
 ];
 
 /* ── CERTIFICATIONS ─────────────────────── */
